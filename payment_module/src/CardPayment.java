@@ -17,6 +17,32 @@ public class CardPayment extends Payment{
         validateCard();
     }
 
+    @Override
+    public boolean validate() {
+        if (cardNumber == null || cardNumber.isEmpty()) {
+            System.out.println("Validation failed: Invalid card number");
+            return false;
+        }
+
+
+        else if (expiryDate == null || expiryDate.isEmpty()) {
+            System.out.println("Validation failed: Invalid expiry date");
+            return false;
+        }
+
+
+        else if (cardHolderName == null || cardHolderName.isEmpty()) {
+            System.out.println("Validation failed: Invalid card holder name");
+            return false;
+        }
+
+
+        else {
+            System.out.println("Card validation passed!");
+            return true;
+        }
+    }
+
     public void validateCard() {
         System.out.println("Validating card number format...");
     }

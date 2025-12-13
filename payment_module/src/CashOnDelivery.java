@@ -1,4 +1,4 @@
-public class CashOnDelivery extends Payment{
+public class CashOnDelivery extends Payment {
 
     public String deliveryAddress;
 
@@ -12,6 +12,11 @@ public class CashOnDelivery extends Payment{
     public CashOnDelivery(double amount, String currency, String deliveryAddress) {
         super(amount, currency);
         this.deliveryAddress = deliveryAddress;
+    }
+
+    @Override
+    public boolean validate() {
+        return false;
     }
 
 }

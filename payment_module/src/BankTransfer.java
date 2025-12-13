@@ -17,4 +17,9 @@ public class BankTransfer extends Payment{
         markAsCompleted();
     }
 
+    @Override
+    public boolean validate() {
+        return false;
+    }
+
 }
