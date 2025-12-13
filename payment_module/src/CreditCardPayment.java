@@ -34,3 +34,4 @@ public class CreditCardPayment extends CardPayment implements Discount{
         return discountedAmount;
     }
 }
+    
